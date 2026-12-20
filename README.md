@@ -8,7 +8,6 @@ Looking for research or startup work in edtech / applied AI.
 
 | Project | What it is |
 |---|---|
-| [**Spot the Spin**](https://iamnotbrainwashed.tech) | Junction 2026, Hostinger challenge, team of 4 ([repo](https://github.com/plumbusp/junction_2026)). A daily game that trains you to spot manipulation techniques in real news headlines, backed by a 3-model LLM detector evaluated on 300+ hand-labelled headlines |
 | [**Työpöytä**](https://github.com/leilochkaaa/tyopoyta) | Junction 2026, City of Espoo challenge. Recruitment events where companies bring a real task, not a booth |
 | [**Takomo Fitter**](https://github.com/leilochkaaa/takomo-measure) | Since AI Hackathon 2026, 3rd place. Golf club fitting from a phone: on-device MediaPipe measurements + a model that says how sure it is |
 | [**suomi-treeni**](https://github.com/leilochkaaa/suomi-treeni) | Interactive Finnish grammar trainers I make for my students |
