@@ -13,24 +13,16 @@ Looking for research or startup work in edtech / applied AI.
 | [**suomi-treeni**](https://github.com/leilochkaaa/suomi-treeni) | Interactive Finnish grammar trainers I make for my students |
 | [**lovegame**](https://github.com/leilochkaaa/lovegame) | A Ren'Py visual novel, birthday present for my best friend |
 
-### 🏆 Achievements
+### Achievements
 
-- 🥉 **Since AI Hackathon 2026**: 3rd place, Takomo Golf challenge
-- 🎤 **Spring Ideakilpailu**: national finalist with *Into the New World*, a platform for immigrants; pitched to investors
-- 🚀 **Helsinki Incubators**: alumni
+-  **Since AI Hackathon 2026**: 3rd place, Takomo Golf challenge
+-  **Spring Ideakilpailu**: national finalist with *Into the New World*, a platform for immigrants; pitched to investors
+-  **Helsinki Incubators**: alumni
 
-### 🎓 Background
+### Background
 
 - **BSc Computer Science** (minor in Mathematics), University of Helsinki, *current*
 - **Vocational qualification in ICT**, Stadin AO
 - **Game development studies**, Vuoksi
-- **Taitaja 2024** competitor, web development
-
-### 🤝 Volunteering
-
-- **Slush 2026**: Investor Lounges
-- **Slush 2025**: Meeting Area
-
-### 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/leila-salpagarova/) · salpagarooova@gmail.com
